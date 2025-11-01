@@ -1,0 +1,83 @@
+# ---- Python básico ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ---- Entornos virtuales ----
+venv/
+.venv/
+env/
+.env/
+.env.*
+*.env
+.python-version
+
+# ---- Django ----
+# DB local (si usas SQLite en dev)
+db.sqlite3
+*.sqlite3
+
+# Archivos generados por collectstatic (configura STATIC_ROOT=staticfiles/)
+staticfiles/
+# Si usas /static como STATIC_ROOT en dev, ignóralo también:
+static/
+
+# Subidas de usuarios
+media/
+
+# Config locales que no deben versionarse
+local_settings.py
+settings_local.py
+
+# Archivos temporales y logs
+*.log
+logs/
+tmp/
+*.pid
+celerybeat-schedule
+celerybeat.pid
+
+# ---- Pruebas y cobertura ----
+.coverage
+.coverage.*
+htmlcov/
+.coverage.*
+.cache/
+.pytest_cache/
+.tox/
+.nox/
+.hypothesis/
+.junit/
+coverage.xml
+
+# ---- Tipado/Linters ----
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- IDEs/OS ----
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# ---- Docker (opcional) ----
+docker-compose.override.yml
+.env.docker
+
+# ---- Poetry/Pipenv (opcional) ----
+poetry.lock
+Pipfile.lock

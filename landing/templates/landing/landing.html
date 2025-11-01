@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+
+{% block title %}
+    Landing page
+{% endblock title %}
+
+
+{% block content %}
+{% if name == "Ricardo" %}
+        <h1>¡Hola Profe!</h1>
+        <h2>Nombre {{name | title}}</h2>
+
+    {% elif name == "Fernando" %}
+        <h1>!Hola FenanGod!</h1>
+    {% else %}
+        <h1>¡Hola invitado!</h1>
+        
+    {% endif %}
+    <h2>Edad: {{age}}</h2>
+    <h2>Fecha: {{today | date:"d/m/Y"}}</h2>
+    <h2>Stack de tecnologías:</h2>
+    <ul>
+        {% for tool in stack %}
+            <li><a href="{% url 'stack' tool.id %}">{{tool.name}}</a></li>
+        {%empty%}
+            <h2>No hay tecnologías disponible</h2>
+        {% endfor %}
+    </ul>
+    
+{% endblock content %}
+    
